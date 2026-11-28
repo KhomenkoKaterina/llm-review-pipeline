@@ -1,5 +1,4 @@
-python-dotenv
-pydantic
-google-genai
-pandas
-
+python-dotenv==1.2.4
+pydantic==2.14.4
+google-genai==2.33.0
+pandas==2.3.3
