@@ -1,3 +1,5 @@
 python-dotenv
 pydantic
 google-genai
+pandas
+
