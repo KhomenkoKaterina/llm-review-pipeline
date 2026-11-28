@@ -18,21 +18,18 @@ Return a JSON object with exactly these fields:
  
 - remote: one of "remote", "hybrid", "onsite", "not_specified".
   Use "not_specified" if the text does not say where the work is done.
-- skills: list of technical skills that are explicitly named in the text.
-  Include ALL of these categories:
-    * programming languages (Python, R, SQL)
-    * libraries, frameworks and tools (pandas, PyTorch, Tableau, Docker)
-    * platforms, cloud services and databases (AWS, BigQuery, PostgreSQL)
-    * technical concepts and methods (statistics, machine learning,
-      deep learning, NLP, A/B testing, time series, ETL, data modeling)
-  Read the whole text, including sections such as "Requirements",
-  "Qualifications", "Preferred" and "Nice to have", and list every such item
-  that is named there. Include items listed as "nice to have".
-  Do NOT include soft skills or vague phrases (communication, teamwork,
-  problem solving, "analytical mindset", "data-driven", domain expertise),
-  and do not include job duties or whole sentences. Use short names
-  (1-3 words), no versions. Do not invent or infer skills that are not
-  written in the text.
+- skills: list of technical skills that are explicitly named in the text:
+  programming languages, libraries, tools, platforms, databases, and named
+  technical methods or techniques. Go through the requirements,
+  qualifications and preferred / nice-to-have sections one item at a time
+  and extract each named item, using the wording from the text.
+  IMPORTANT: fields of study listed in degree or education requirements
+  (e.g. "degree in Statistics, Mathematics or Computer Science") are NOT
+  skills. List a subject as a skill only if the text asks for experience,
+  knowledge or skills in it (e.g. "experience with statistical modeling").
+  Do NOT add a term that does not appear in the text, even if it is implied.
+  Do NOT include soft skills, management or leadership skills, business
+  domains, or generic phrases. Use short names (1-3 words), no versions.
 - years_experience_min: the minimum number of years of experience as an integer,
   or null if the text does not state it. If a range is given (e.g. "3-5 years"),
   use the lower number.
